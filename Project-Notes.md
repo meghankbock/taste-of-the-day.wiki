@@ -5,7 +5,7 @@
 * 2nd API: https://developers.google.com/calendar/api
 
 ## User Story
-As a busy person always on the go, I want to be able to search recipes and plan meals for the week so that I can save time and help make life a little less hectic.
+As a busy person always on the go, I want to be able to search recipes and plan meals for the week in order to help save time and make life a little less hectic.
 
 ## Project Title Ideas
 * Recipes on the Go
