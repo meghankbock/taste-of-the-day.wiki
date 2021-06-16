@@ -1,12 +1,12 @@
-Welcome to the project-1 wiki!
+# Welcome to the project-1 wiki!
 
-**APIs**
-1st API: https://developer.edamam.com/edamam-recipe-api
-2nd API: https://developers.google.com/calendar/api
+## APIs
+* 1st API: https://developer.edamam.com/edamam-recipe-api
+* 2nd API: https://developers.google.com/calendar/api
 
-**User Story**
+## User Story
 As a busy person always on the go, I want to be able to search recipes and plan meals for the week so that I can save time and help make life a little less hectic.
 
-**Project Title Ideas**
+## Project Title Ideas
 * Recipes on the Go
 * Pantry
