@@ -14,6 +14,7 @@
 
 ## Secondary Page
 * Individual Recipe Container
+  * Modal element for adding recipe to Weekly Planner
 * Weekly Planner Container (displayed on all pages)
   * Current Week (default)
     * Individual Day Container
@@ -24,6 +25,8 @@
 
 ## Shopping List Page
 * Shopping List Container
+  * Current Week Shopping List
+  * Next Week Shopping List
 * Weekly Planner Container (displayed on all pages)
   * Current Week (default)
     * Day of the Week container
