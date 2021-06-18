@@ -39,4 +39,14 @@
 * When individual recipe added to a day, DOM manipulation is used to render it on the page. Each recipe will include link to add to Google Calendar
 * Use button to toggle between Current Week Planner and Next Week Planner
 
+## JS Issues
+* Homepage
+ * Initialize API #1 + setup parameters
+ * Render API results using DOM manipulation
+ * Initialize API #2 + setup parameters
+ * Append API #2 to Parent Recipes
+ * Weekly Calendar
+* Individual Recipe Page
+ * Render modal for adding recipe using DOM manipulation
+
 
