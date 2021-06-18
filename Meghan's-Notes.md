@@ -41,12 +41,12 @@
 
 ## JS Issues
 * Homepage
- * Initialize API #1 + setup parameters
- * Render API results using DOM manipulation
- * Initialize API #2 + setup parameters
- * Append API #2 to Parent Recipes
- * Weekly Calendar
+  * Initialize API #1 + setup parameters
+  * Render API results using DOM manipulation
+  * Initialize API #2 + setup parameters
+  * Append API #2 to Parent Recipes
+  * Weekly Calendar
 * Individual Recipe Page
- * Render modal for adding recipe using DOM manipulation
+  * Render modal for adding recipe using DOM manipulation
 
 
